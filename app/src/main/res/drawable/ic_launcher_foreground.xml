@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- '1' ve alt kol: katmanlı ana çizgi -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M31,36 L41,30 L41,72 L35,72 L35,40 L31,42 Z" />
+    <!-- 'L' ana gövde -->
+    <path
+        android:fillColor="#00E5A0"
+        android:pathData="M48,30 L56,30 L56,64 L77,64 L77,72 L48,72 Z" />
+    <!-- Küçük vurgulama çubuğu -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M62,36 L77,36 L77,42 L62,42 Z" />
+</vector>
