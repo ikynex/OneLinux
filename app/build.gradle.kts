@@ -1,15 +1,3 @@
-val appVersionCode = (project.findProperty("appVersionCode") as String?)?.toIntOrNull() ?: 1
-val appVersionName = (project.findProperty("appVersionName") as String?) ?: "0.1.0-local"
-
-defaultConfig {
-    applicationId = "com.ikynex.onelinux"
-    minSdk = 29
-    targetSdk = 34
-    versionCode = appVersionCode
-    versionName = appVersionName
-
-}
-
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -28,8 +16,7 @@ android {
         targetSdk = 34
         versionCode = appVersionCode
         versionName = appVersionName
-  
-}
+    }
 
     buildTypes {
         release {
