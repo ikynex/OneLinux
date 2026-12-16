@@ -15,6 +15,9 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+val appVersionCode = (project.findProperty("appVersionCode") as String?)?.toIntOrNull() ?: 1
+val appVersionName = (project.findProperty("appVersionName") as String?) ?: "0.1.0-local"
+
 android {
     namespace = "com.ikynex.onelinux"
     compileSdk = 34
@@ -23,9 +26,10 @@ android {
         applicationId = "com.ikynex.onelinux"
         minSdk = 29
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1.0-gentoo"
-    }
+        versionCode = appVersionCode
+        versionName = appVersionName
+  
+}
 
     buildTypes {
         release {
